@@ -15,10 +15,10 @@ Raspberry Pi 5 上での slee-Pi 3 の動作状況をまとめています。
 ### 動作確認済み環境
 
 [Raspberry Pi OS Lite](https://www.raspberrypi.com/software/operating-systems/)
-> Release date: May 13th 2025  
-System: 32-bit / 64-bit  
+> Release date: Apr 21st 2026  
+System: 64-bit  
 Kernel version: 6.12  
-Debian version: 12 (bookworm)    
+Debian version: 13 (trixie)    
 
 ### 32-bit 環境での注意点
 32-bit 用の rpi-6.12 カーネルでは、slee-Pi 3 に搭載されている [RTC（リアルタイムクロック）](https://github.com/mechatrax/slee-pi3/wiki/ハードウェア#4-リアルタイムクロック)が認識されません。  
