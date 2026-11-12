@@ -7,7 +7,10 @@ OS には Raspberry Pi OS (Raspbian) を採用し、slee-Pi 3 の動作に必要
 slee-Pi 3 は標準で I2C アドレスの 0x6E と 0x6F を使用します。  
 
 * I2C の周波数を固定しています  
-slee-Pi 3 の誤動作を防ぐために core_freq=250 に設定しています。  
+slee-Pi 3 の誤動作を防ぐために core_freq_fixed=1 に設定しています。  
+
+> [!NOTE]
+> 20250520 以前のリリースでは core_freq=250 に設定しています。
 
 ## ダウンロード
 OS のイメージファイルは次のリンク先からダウンロードできます。  
